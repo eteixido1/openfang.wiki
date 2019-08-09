@@ -33,5 +33,25 @@ General:
     ON/OFF: Turns On/Off the **Auto**-night mode (this not enable IR LED neither IR CUT)
     Number of measurements: This value indicate the number of snaps compared to Turn On/Off Night Mode. 1 should turn On/Off light mode quick and 15 to slow.
 `Lights in a room could affect at the begining of the record/captures with a quick change in slow value, slow change is recomended for no artifical light close`
+  IMP:
+    Night Mode: Turns On/Off night mode immediately
+    Flip: Rotate image 180º
+  Video Settings:
+    Video Size: Resolution of Camera image (Remember that Quality affect at device memory use)
+    Video Format: FixedQP, CBR, VBR, SMART is the encoding format from fixed to variable
+    Bitrate: Recomended 500
+`For SXJ02ZM Ingenic 64Mb Recomended value could be 1600x900, VBR, 1500`
+  RTSP Settings:
+    Enable Audio: Enable Audio recording on rtsp
+    Stream: H264/MJPEG
+    Port: 8554
+    Path:
+  Timelapse:
+    Iterval: 2.0
+    Duration: 0
+> Set to 0 for unlimited
+OSD:
+
+
 
     
